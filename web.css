@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --green: #193a3d;
+  --cream: #f6f2e9;
+  --gold: #e7a548;
+  --teal: #29766d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  font-family: "DM Sans", sans-serif;
+}
+
+.display {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.font-mono {
+  font-family: "DM Mono", monospace;
+}
+
+.eyebrow {
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.grid-paper {
+  background-image:
+    linear-gradient(rgba(246, 242, 233, .35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(246, 242, 233, .35) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.noise {
+  position: relative;
+  isolation: isolate;
+}
+
+.noise::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  opacity: .035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E");
+}
+
+.animate-rise {
+  animation: rise .8s ease both;
+}
+
+.delay-1 {
+  animation-delay: .12s;
+}
+
+.delay-2 {
+  animation-delay: .24s;
+}
+
+.delay-3 {
+  animation-delay: .36s;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.service-card,
+.project-card {
+  transition: transform .3s ease, background-color .3s ease;
+}
+
+.service-card:hover {
+  background: rgba(25, 58, 61, .035);
+}
+
+.service-card:hover .service-icon {
+  transform: rotate(8deg) scale(1.08);
+}
+
+.service-icon {
+  transition: transform .3s ease;
+}
+
+.project-card img {
+  transition: transform .6s ease;
+}
+
+.project-card:hover img {
+  transform: scale(1.035);
+}
+
+.btn-arrow span {
+  transition: transform .25s ease;
+}
+
+.btn-arrow:hover span {
+  transform: translate(3px, -2px);
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+@media (max-width: 640px) {
+  .noise::after {
+    opacity: .025;
+  }
+}
