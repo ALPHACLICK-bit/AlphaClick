@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALPHA CLICK — MEP Engineering</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise">
+
+    <!-- Header -->
+    <header id="header" class="absolute inset-x-0 top-0 z-40 text-[#f6f2e9]">
+      <div class="mx-auto flex max-w-[1280px] items-center justify-between px-5 py-6 md:px-10 md:py-8">
+        <a href="#top" class="flex items-center gap-3 text-[#f6f2e9]">
+          <span class="grid h-9 w-9 place-items-center border border-current">
+            <span class="relative block h-4 w-4 border-2 border-current">
+              <span class="absolute -right-[5px] -top-[5px] h-2 w-2 bg-[#e7a548]"></span>
+            </span>
+          </span>
+          <span class="display text-[18px] font-bold tracking-[-.06em]">
+            ALPHA <span class="font-normal opacity-60">CLICK</span>
+          </span>
+        </a>
+
+        <nav class="hidden items-center gap-8 text-[11px] font-semibold uppercase tracking-[.13em] text-[#f6f2e9]/75 lg:flex">
+          <a href="#services" class="transition-colors hover:text-[#e7a548]">Services</a>
+          <a href="#approach" class="transition-colors hover:text-[#e7a548]">Our approach</a>
+          <a href="#projects" class="transition-colors hover:text-[#e7a548]">Projects</a>
+          <a href="#contact" class="transition-colors hover:text-[#e7a548]">Contact</a>
+        </nav>
+
+        <a href="#contact" class="hidden items-center gap-2 border border-[#f6f2e9]/40 px-4 py-2.5 text-[10px] font-bold uppercase tracking-[.14em] transition-colors hover:border-[#e7a548] hover:bg-[#e7a548] hover:text-[#193a3d] sm:flex">
+          Start a conversation <span>↘</span>
+        </a>
+
+        <button id="mobile-menu-button" class="grid h-10 w-10 place-items-center border border-[#f6f2e9]/40 lg:hidden" aria-label="Open menu">
+          <span id="menu-icon">☰</span>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden border-t border-[#f6f2e9]/20 bg-[#193a3d] px-5 py-5 lg:hidden">
+        <nav class="flex flex-col gap-5 text-xs font-semibold uppercase tracking-[.13em]">
+          <a href="#services" class="border-b border-[#f6f2e9]/15 pb-4 text-[#f6f2e9]/85">Services</a>
+          <a href="#approach" class="border-b border-[#f6f2e9]/15 pb-4 text-[#f6f2e9]/85">Our approach</a>
+          <a href="#projects" class="border-b border-[#f6f2e9]/15 pb-4 text-[#f6f2e9]/85">Projects</a>
+          <a href="#contact" class="border-b border-[#f6f2e9]/15 pb-4 text-[#f6f2e9]/85">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- Hero -->
+      <section id="top" class="relative flex min-h-[760px] items-end overflow-hidden bg-[#193a3d] text-[#f6f2e9] md:min-h-[850px]">
+        <img src="islamabad-building.jpg" alt="Modern building in Islamabad at dusk"
+             class="absolute inset-0 h-full w-full object-cover opacity-55">
+        <div class="absolute inset-0 bg-[linear-gradient(90deg,rgba(25,58,61,.97)_0%,rgba(25,58,61,.75)_43%,rgba(25,58,61,.2)_100%)]"></div>
+        <div class="absolute inset-0 grid-paper opacity-[.12]"></div>
+
+        <div class="relative mx-auto w-full max-w-[1280px] px-5 pb-20 pt-40 md:px-10 md:pb-28">
+          <div class="max-w-[730px]">
+            <p class="eyebrow animate-rise text-[#e7a548]">MEP engineering · Islamabad, Pakistan</p>
+
+            <h1 class="display animate-rise delay-1 mt-7 max-w-[760px] text-[clamp(3.4rem,8.5vw,7.6rem)] font-medium leading-[.91]">
+              The systems<br><span class="text-[#e7a548]">behind</span> the build.
+            </h1>
+
+            <p class="animate-rise delay-2 mt-8 max-w-[520px] text-[15px] leading-7 text-[#f6f2e9]/70 md:text-[17px]">
+              MEP, electrical, and technology infrastructure delivered with the precision your building deserves — from Islamabad, across Pakistan.
+            </p>
+
+            <div class="animate-rise delay-3 mt-10 flex flex-wrap items-center gap-4">
+              <a href="#contact" class="btn-arrow flex items-center gap-2 bg-[#e7a548] px-5 py-3.5 text-[11px] font-bold uppercase tracking-[.13em] text-[#193a3d] hover:bg-[#f2c276]">
+                Discuss your project <span>→</span>
+              </a>
+              <a href="#services" class="btn-arrow flex items-center gap-2 px-4 py-3 text-[11px] font-bold uppercase tracking-[.13em] text-[#f6f2e9]/80 hover:text-[#e7a548]">
+                Explore capabilities <span>↘</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="mt-20 flex items-end justify-between border-t border-[#f6f2e9]/20 pt-5 md:mt-28">
+            <p class="max-w-[235px] text-[11px] leading-5 text-[#f6f2e9]/55">
+              Built for the people responsible for making complex projects work.
+            </p>
+
+            <div class="hidden gap-10 text-right sm:flex">
+              <div><p class="display text-3xl text-[#e7a548]">12+</p><p class="eyebrow mt-2 text-[#f6f2e9]/50">Years in field</p></div>
+              <div><p class="display text-3xl text-[#e7a548]">04</p><p class="eyebrow mt-2 text-[#f6f2e9]/50">Core disciplines</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Intro -->
+      <section class="bg-[#e9e4d8] px-5 py-24 md:px-10 md:py-36">
+        <div class="mx-auto grid max-w-[1280px] gap-12 md:grid-cols-[1fr_1.3fr] md:gap-20">
+          <div>
+            <p class="eyebrow">01 / Built on accountability</p>
+            <div class="mt-16 hidden h-px w-24 bg-[#e7a548] md:block"></div>
+          </div>
+          <div>
+            <h2 class="display max-w-[730px] text-[clamp(2.4rem,5.2vw,5rem)] font-medium leading-[.98] text-[#193a3d]">
+              Good engineering is felt, not seen.
+            </h2>
+            <p class="mt-8 max-w-[570px] text-[16px] leading-7 text-[#193a3d]/65">
+              When a building is working properly, people move through it without thinking about why. The air is right. The lights respond. The power holds. That quiet confidence is our work.
+            </p>
+            <a href="#approach" class="btn-arrow mt-9 inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[.13em] text-[#29766d] hover:text-[#193a3d]">
+              How we work <span>→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="bg-[#f1ede4] px-5 py-24 md:px-10 md:py-32">
+        <div class="mx-auto max-w-[1280px]">
+          <div class="flex flex-col justify-between gap-5 border-b border-[#193a3d]/15 pb-8 md:flex-row md:items-end">
+            <div>
+              <p class="eyebrow">02 / What we do</p>
+              <h2 class="display mt-5 text-[clamp(2.6rem,5vw,5.2rem)] font-medium leading-none text-[#193a3d]">
+                One team.<br>Every system.
+              </h2>
+            </div>
+            <p class="max-w-[270px] text-sm leading-6 text-[#193a3d]/60">
+              From design intent to commissioning, our disciplines are coordinated from the first drawing.
+            </p>
+          </div>
+
+          <div id="services-grid" class="mt-10 grid gap-3 md:grid-cols-2"></div>
+        </div>
+      </section>
+
+      <!-- Approach -->
+      <section id="approach" class="bg-[#193a3d] px-5 py-24 text-[#f6f2e9] md:px-10 md:py-32">
+        <div class="mx-auto max-w-[1280px]">
+          <div class="grid gap-14 md:grid-cols-[.8fr_1.4fr]">
+            <div>
+              <p class="eyebrow text-[#e7a548]">03 / Our approach</p>
+              <h2 class="display mt-6 text-[clamp(2.7rem,5vw,5rem)] font-medium leading-[.97]">
+                Clear work.<br><span class="text-[#e7a548]">Calm sites.</span>
+              </h2>
+            </div>
+
+            <div id="steps-grid" class="grid gap-8 sm:grid-cols-3"></div>
+          </div>
+
+          <div class="mt-24 grid items-end gap-8 border-t border-[#f6f2e9]/20 pt-7 md:grid-cols-[1fr_auto]">
+            <p class="max-w-[620px] text-[clamp(1.4rem,2.6vw,2.4rem)] leading-tight text-[#f6f2e9]/90">
+              “The best subcontractor is the one who makes the whole project team look better.”
+            </p>
+            <p class="eyebrow text-[#f6f2e9]/45">A site-first philosophy</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="bg-[#e9e4d8] px-5 py-24 md:px-10 md:py-32">
+        <div class="mx-auto max-w-[1280px]">
+          <div class="flex items-end justify-between border-b border-[#193a3d]/15 pb-8">
+            <div>
+              <p class="eyebrow">04 / Selected work</p>
+              <h2 class="display mt-5 text-[clamp(2.6rem,5vw,5.2rem)] font-medium leading-none text-[#193a3d]">
+                Proof in the detail.
+              </h2>
+            </div>
+            <span class="hidden font-mono text-xs text-[#193a3d]/45 md:block">01 — 02</span>
+          </div>
+
+          <div id="projects-grid" class="mt-10 grid gap-12 md:grid-cols-2"></div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="bg-[#e7a548] px-5 py-24 md:px-10 md:py-32">
+        <div class="mx-auto max-w-[1280px]">
+          <div class="grid gap-14 md:grid-cols-[.9fr_1.1fr] md:gap-24">
+            <div>
+              <p class="eyebrow text-[#193a3d]/70">05 / Start a project</p>
+              <h2 class="display mt-6 text-[clamp(3rem,6vw,6rem)] font-medium leading-[.9] text-[#193a3d]">
+                Let’s make<br>it work.
+              </h2>
+              <p class="mt-7 max-w-[380px] text-sm leading-6 text-[#193a3d]/70">
+                Tell us what you’re building, where it is, and where you need certainty. We’ll come back with the right next step.
+              </p>
+
+              <div class="mt-12 space-y-5 border-t border-[#193a3d]/20 pt-6 text-sm text-[#193a3d]">
+                <a href="tel:+923333270779" class="flex items-center gap-3 hover:underline">☎ +923333270779</a>
+                <a href="mailto:alphaclick.tariq@outlook.com" class="flex items-center gap-3 hover:underline">✉ alphaclick.tariq@outlook.com</a>
+                <p class="flex items-start gap-3">⌂ <span>Suite 402, Jinnah Avenue<br>Islamabad, Pakistan</span></p>
+              </div>
+            </div>
+
+            <div class="md:pt-8">
+              <div id="contact-confirmation" class="hidden border border-[#193a3d]/25 bg-[#f1c271]/60 p-8 md:p-12">
+                <div class="grid h-12 w-12 place-items-center bg-[#193a3d] text-[#e7a548]">✓</div>
+                <h3 class="display mt-8 text-3xl font-medium text-[#193a3d]">Message received.</h3>
+                <p id="confirmation-text" class="mt-4 max-w-[390px] text-sm leading-6 text-[#193a3d]/70"></p>
+                <button id="send-another" class="mt-8 text-[11px] font-bold uppercase tracking-[.13em] text-[#29766d] underline underline-offset-4">
+                  Send another enquiry
+                </button>
+              </div>
+
+              <form id="contact-form" class="space-y-5">
+                <div class="grid gap-5 sm:grid-cols-2">
+                  <label class="block">
+                    <span class="eyebrow text-[#193a3d]/60">Your name</span>
+                    <input id="name" required class="mt-3 w-full border-b border-[#193a3d]/35 bg-transparent px-0 py-3 text-sm text-[#193a3d] outline-none placeholder:text-[#193a3d]/35 focus:border-[#193a3d]" placeholder="Full name">
+                  </label>
+
+                  <label class="block">
+                    <span class="eyebrow text-[#193a3d]/60">Email address</span>
+                    <input id="email" required type="email" class="mt-3 w-full border-b border-[#193a3d]/35 bg-transparent px-0 py-3 text-sm text-[#193a3d] outline-none placeholder:text-[#193a3d]/35 focus:border-[#193a3d]" placeholder="you@company.com">
+                  </label>
+                </div>
+
+                <label class="block">
+                  <span class="eyebrow text-[#193a3d]/60">Project type</span>
+                  <select id="project-type" required class="mt-3 w-full border-b border-[#193a3d]/35 bg-transparent px-0 py-3 text-sm text-[#193a3d] outline-none focus:border-[#193a3d]">
+                    <option value="">Select a discipline</option>
+                    <option>MEP engineering</option>
+                    <option>Electrical contracting</option>
+                    <option>Technology networks</option>
+                    <option>Full project delivery</option>
+                  </select>
+                </label>
+
+                <label class="block">
+                  <span class="eyebrow text-[#193a3d]/60">A little about the project</span>
+                  <textarea id="message" required rows="3" class="mt-3 w-full resize-none border-b border-[#193a3d]/35 bg-transparent px-0 py-3 text-sm text-[#193a3d] outline-none placeholder:text-[#193a3d]/35 focus:border-[#193a3d]" placeholder="Location, scale, timeline..."></textarea>
+                </label>
+
+                <button type="submit" class="btn-arrow flex items-center gap-2 bg-[#193a3d] px-5 py-4 text-[11px] font-bold uppercase tracking-[.13em] text-[#f6f2e9] hover:bg-[#29766d]">
+                  Send enquiry <span>→</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#193a3d] px-5 py-10 text-[#f6f2e9] md:px-10">
+      <div class="mx-auto max-w-[1280px]">
+        <div class="flex flex-col justify-between gap-8 border-b border-[#f6f2e9]/20 pb-10 md:flex-row md:items-end">
+          <a href="#top" class="flex items-center gap-3 text-[#f6f2e9]">
+            <span class="grid h-9 w-9 place-items-center border border-current">
+              <span class="relative block h-4 w-4 border-2 border-current">
+                <span class="absolute -right-[5px] -top-[5px] h-2 w-2 bg-[#e7a548]"></span>
+              </span>
+            </span>
+            <span class="display text-[18px] font-bold tracking-[-.06em]">
+              ALPHA <span class="font-normal opacity-60">CLICK</span>
+            </span>
+          </a>
+
+          <div class="max-w-[290px] text-sm leading-6 text-[#f6f2e9]/55">
+            Engineering the confidence to build further, in Islamabad and beyond.
+          </div>
+        </div>
+
+        <div class="flex flex-col justify-between gap-5 pt-6 text-[10px] uppercase tracking-[.13em] text-[#f6f2e9]/45 sm:flex-row">
+          <span>© <span id="year"></span> ALPHA CLICK · Islamabad, Pakistan</span>
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" class="flex items-center gap-2 hover:text-[#e7a548]">
+            in LinkedIn
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <a href="#top" class="fixed bottom-5 right-5 z-30 grid h-11 w-11 place-items-center bg-[#193a3d] text-[#e7a548] shadow-lg transition-transform hover:-translate-y-1" aria-label="Back to top">
+      ↗
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
